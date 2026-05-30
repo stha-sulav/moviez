@@ -1,0 +1,27 @@
+# --- Version Control & IDEs ---
+.git
+.gitignore
+.vs/
+.vscode/
+**/.DS_Store
+
+# --- Build Artifacts & Dependencies (Global rules) ---
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/*.user
+
+# --- Logs & Temp Files ---
+*.log
+**/*.log
+.eslintcache
+
+# --- Docker Specific Configuration ---
+# DO NOT ignore subfolder Dockerfiles! Only ignore root-level compose files.
+docker-compose*.yml
+.dockerignore
+
+# --- Documentation ---
+README.md
+LICENSE

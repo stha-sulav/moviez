@@ -1,0 +1,67 @@
+# ==========================================
+# 1. Operating System & IDE Files
+# ==========================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# JetBrains (Rider, WebStorm, etc.)
+.idea/
+*.ihp
+*.ids
+*.ipr
+*.iws
+
+# Visual Studio / VS Code
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================================
+# 2. .NET 10 Backend (C# / EF Core)
+# ==========================================
+**/bin/
+**/obj/
+Log/
+Logs/
+
+# EF Core Migrations / User Secrets Caches
+.microsoft.dotnet.internal.web.usersecrets.json
+appsettings.Development.json
+
+# ==========================================
+# 3. React Frontend (Node / Vite)
+# ==========================================
+**/node_modules/
+**/dist/
+**/build/
+
+# Vite local logs & caches
+.eslintcache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+.nuxt/
+
+# ==========================================
+# 4. Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.env
